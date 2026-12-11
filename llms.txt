@@ -18,6 +18,13 @@
 - [Home](https://abdulhamid866.github.io/): profile, current build priorities, projects and contact
 - [AI ASSOCIATION](https://abdulhamid866.github.io/ai-association/): the organization he founded
 
+## AI Association
+
+- [AI ASSOCIATION](https://abdulhamid866.github.io/ai-association/): an organization he founded. Its own site describes it as a community, a training ground and a product studio for the next stage of intelligence, starting with the people.
+- Who it is for: people building toward general and superintelligence, working on general AI together.
+- What it runs: a WhatsApp community for daily conversation and quick help, LinkedIn updates and essays, and research discussions where ideas on AGI and superintelligence are shared and questioned with evidence.
+- Links: [LinkedIn](https://www.linkedin.com/company/associationartificialai/), [join the WhatsApp community](https://wa.me/message/SHBAZ6SMZOWVC1)
+
 ## Projects
 
 - [Papertrail Research Assistant](https://github.com/Abdulhamid866/papertrail-research-assistant-v1): in progress. Early prototype of a research-assistant web app with document upload and the OpenAI API.

@@ -137,6 +137,14 @@ a{color:var(--green)}
 .section-head .eyebrow{margin-top:var(--space-1)}
 
 .banner{margin:0 0 var(--space-4)}
+.banner-link{
+  display:block;
+  border-radius:var(--radius-lg);
+  text-decoration:none;
+  transition:box-shadow .18s ease;
+}
+.banner-link:hover{box-shadow:0 0 0 2px var(--green)}
+.banner-link:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 .banner img{width:100%;aspect-ratio:3.2/1;object-fit:cover;object-position:center;border-radius:var(--radius-lg)}
 
 /* ---- grids & cards ---- */

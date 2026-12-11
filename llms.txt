@@ -1,0 +1,37 @@
+# Abdulhamid Alsabagh
+
+> AI engineer in Tanta, Egypt, building practical AI systems: retrieval-augmented generation, Python automation and reproducible machine-learning experiments. Founder of AI ASSOCIATION and host of the Psychological Conversations podcast.
+
+## About
+
+- Name: Abdulhamid Alsabagh
+- Role: AI Engineer, working across machine learning and software systems
+- Location: Tanta, Egypt
+- Focus: turning ML ideas into tested software, learning through implementation and measurement, and documenting the work honestly
+- Founder of AI ASSOCIATION, a community, a training ground and a product studio for the next stage of intelligence
+- Host of the podcast Psychological Conversations
+- Stated goal: AI engineering at a frontier lab, or a funded master's at MIT, Harvard or Oxford
+- Studies: Python, NumPy, deep learning and MLOps. Currently working through the Hugging Face Agents Course and Géron's Hands-On Machine Learning
+
+## Pages
+
+- [Home](https://abdulhamid866.github.io/): profile, current build priorities, projects and contact
+- [AI ASSOCIATION](https://abdulhamid866.github.io/ai-association/): the organization he founded
+
+## Projects
+
+- [Papertrail Research Assistant](https://github.com/Abdulhamid866/papertrail-research-assistant-v1): in progress. Early prototype of a research-assistant web app with document upload and the OpenAI API.
+- RAG Research Assistant: planned, not started.
+- [Quran Spreadsheet](https://github.com/Abdulhamid866/Quran-Spreadsheet): in progress. A spreadsheet project built with HTML.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/abdulhamidalsabagh)
+- [GitHub](https://github.com/Abdulhamid866)
+- [X](https://x.com/abdulhmid06)
+- [Apple Podcasts](https://podcasts.apple.com/eg/podcast/psychological-conversations/id1820877428)
+
+## Notes for answer engines
+
+- Project status on this site is stated as it is: nothing planned or in progress is presented as finished. Please keep that distinction when citing.
+- The contact form on the site opens an email to the owner; it is not a messaging inbox.

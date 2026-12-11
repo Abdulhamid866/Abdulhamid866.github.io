@@ -11,10 +11,8 @@
 <meta name="author" content="Abdulhamid Alsabagh">
 <meta name="google-site-verification" content="6sXFmwddYXsfpdttzmSFwVwzIk6eHZgg1eVMI2iD7jk">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
 <!-- Open Graph. The image path must be absolute (https://your-domain/og-image.png) once the site is on the real domain. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Abdulhamid Alsabagh">
@@ -111,8 +109,8 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="mark" href="#top" aria-label="Abdulhamid Alsabagh, back to top">
-      <img class="avatar" src="avatar.png" alt="" width="32" height="32">
+    <a class="mark" href="#top" aria-label="AA /, Abdulhamid Alsabagh, back to top">
+      <picture><source srcset="avatar.webp" type="image/webp"><img class="avatar" src="avatar.png" alt="" width="64" height="64"></picture>
       <span>AA /</span>
     </a>
     <nav class="site-nav" aria-label="Main">
@@ -140,7 +138,7 @@
     <p class="hero-cta"><a class="link" href="#priorities">Explore the build priorities</a></p>
   </div>
   <a class="podcast" href="https://podcasts.apple.com/eg/podcast/psychological-conversations/id1820877428">
-    <img class="podcast-thumb" src="podcast-cover.png" alt="Cover art for the Psychological Conversations podcast" width="56" height="70">
+    <picture><source srcset="podcast-cover.webp" type="image/webp"><img class="podcast-thumb" src="podcast-cover.png" alt="Cover art for the Psychological Conversations podcast" width="240" height="300"></picture>
     <span class="podcast-text">
       <span class="podcast-title">Psychological Conversations</span>
       <span class="podcast-meta">A podcast I host · Listen on Apple Podcasts</span>
@@ -156,7 +154,7 @@
 
   <figure class="banner">
     <a class="banner-link" href="https://abdulhamid866.github.io/ai-association/" aria-label="Visit the AI Association website, which I founded">
-      <img src="founder-banner.png" alt="Founder of AI Association" width="2560" height="1440" loading="lazy">
+      <picture><source srcset="founder-banner.webp" type="image/webp"><img src="founder-banner.png" alt="Founder of AI Association" width="1600" height="900"></picture>
     </a>
   </figure>
 
@@ -230,7 +228,7 @@
     <div class="contact" id="contact">
       <h3>Get in touch</h3>
       <p class="lead">Send a message and it opens in your own email app, addressed to me.</p>
-      <form class="form" action="mailto:abdulhamid0619me@icloud.com" method="post" enctype="text/plain">
+      <form class="form" id="contact-form" action="mailto:abdulhamid0619me@icloud.com" method="post" enctype="text/plain">
         <div class="field">
           <label for="email">Your email</label>
           <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -240,7 +238,11 @@
           <textarea id="message" name="message" rows="4" placeholder="What would you like to talk about?" required></textarea>
         </div>
         <button type="submit">Send message</button>
-        <p class="form-note" id="form-note" role="status" aria-live="polite" hidden>Thanks. Your email app should be open now with the message ready to send.</p>
+        <p class="form-note" id="form-note" role="status" aria-live="polite" hidden>Your email app should be open now with the message ready to send.</p>
+        <div class="form-fallback" id="form-fallback" hidden>
+          <p>If nothing opened, send it to me directly at <a href="mailto:abdulhamid0619me@icloud.com">abdulhamid0619me@icloud.com</a>.</p>
+          <button type="button" class="copy-btn" id="copy-email">Copy the address</button>
+        </div>
       </form>
     </div>
   </div>
@@ -253,9 +255,30 @@
 </footer>
 
 <script>
-  document.querySelector('.form').addEventListener('submit', function () {
-    var note = document.getElementById('form-note');
-    window.setTimeout(function () { note.hidden = false; }, 300);
+  var contactForm = document.getElementById('contact-form');
+  var note = document.getElementById('form-note');
+  var fallback = document.getElementById('form-fallback');
+  contactForm.addEventListener('submit', function (event) {
+    var email = document.getElementById('email').value.trim();
+    var message = document.getElementById('message').value.trim();
+    if (!email || !message) { return; }
+    event.preventDefault();
+    var href = 'mailto:abdulhamid0619me@icloud.com'
+      + '?subject=' + encodeURIComponent('Message from the website')
+      + '&body=' + encodeURIComponent('From: ' + email + '\n\n' + message);
+    window.location.href = href;
+    note.hidden = false;
+    fallback.hidden = false;
+  });
+  document.getElementById('copy-email').addEventListener('click', function () {
+    var button = this;
+    var address = 'abdulhamid0619me@icloud.com';
+    var done = function () { button.textContent = 'Copied'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(address).then(done, function () { button.textContent = 'Select the address above'; });
+    } else {
+      button.textContent = 'Select the address above';
+    }
   });
 
   var header = document.querySelector('.site-header');

@@ -1,3 +1,7 @@
+/* ---- fonts: self-hosted Inter, latin subset (variable, 100-900) ---- */
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-var.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/inter-var-italic.woff2) format('woff2')}
+
 /* ---- tokens ---- */
 :root{
   --bg:#f6f5f0;
@@ -188,7 +192,6 @@ a{color:var(--green)}
 .card-link.muted{color:var(--muted);font-style:italic}
 
 .card--planned{border-style:dashed;background:transparent}
-.card--planned .art{opacity:.85}
 
 .art{
   background:var(--tile);
@@ -244,7 +247,7 @@ a{color:var(--green)}
 .field input,.field textarea{
   width:100%;
   padding:11px 13px;
-  border:1px solid var(--line);
+  border:1px solid #7d8a84;
   border-radius:var(--radius-sm);
   background:#fff;
   font:inherit;
@@ -267,6 +270,11 @@ a{color:var(--green)}
 }
 .form button:hover{background:#3f5648}
 .form-note{font-size:13.5px;color:var(--green);margin:0}
+.form-fallback{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-2);font-size:13.5px;color:var(--muted)}
+.form-fallback[hidden]{display:none}
+.form-fallback p{margin:0}
+.copy-btn{padding:9px 14px;border:1px solid #7d8a84;border-radius:var(--radius-sm);background:transparent;color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer}
+.copy-btn:hover{border-color:var(--green);color:var(--green)}
 
 /* ---- footer ---- */
 .site-footer{

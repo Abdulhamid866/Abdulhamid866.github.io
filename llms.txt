@@ -29,7 +29,6 @@
 
 - [Papertrail Research Assistant](https://github.com/Abdulhamid866/papertrail-research-assistant-v1): in progress. Early prototype of a research-assistant web app with document upload and the OpenAI API.
 - RAG Research Assistant: planned, not started.
-- [Quran Spreadsheet](https://github.com/Abdulhamid866/Quran-Spreadsheet): in progress. A spreadsheet project built with HTML.
 
 ## Profiles
 

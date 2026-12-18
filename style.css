@@ -328,14 +328,28 @@ a{color:var(--green)}
 .next-line .eyebrow{margin:0}
 
 /* ---- about additions ---- */
-.about-banner{margin:var(--space-4) 0 0;max-width:520px}
-.podcast--inline{margin-top:var(--space-4);max-width:420px}
+.about-banner{margin:var(--space-4) 0 0;max-width:520px}.about-intro{
+  display:grid;
+  grid-template-columns:320px minmax(0,1fr);
+  gap:var(--space-4);
+  align-items:start;
+}
+.about-intro + .lead{margin-top:var(--space-2)}
+.portrait{margin:0}
+.portrait img{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:var(--radius-lg);
+  background:var(--tile);
+}
 
 @media (max-width:900px){
   .project{grid-template-columns:1fr;gap:var(--space-3)}
 }
 @media (max-width:760px){
   .about-banner{display:none}
+  .about-intro{grid-template-columns:1fr;gap:var(--space-3)}
   .site-nav a{display:inline-block;padding:10px 0}
   .hero-quote{margin-top:var(--space-2)}
 }

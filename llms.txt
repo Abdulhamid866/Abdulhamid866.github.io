@@ -1,6 +1,6 @@
 # Abdulhamid Alsabagh
 
-> AI engineer in Tanta, Egypt, building practical AI systems: retrieval-augmented generation, Python automation and reproducible machine-learning experiments. Founder of AI ASSOCIATION and host of the Psychological Conversations podcast.
+> AI Engineer in Tanta, Egypt, building practical AI systems: retrieval-augmented generation, Python automation and reproducible machine-learning experiments. Founder of AI ASSOCIATION and host of the Psychological Conversations podcast.
 
 ## About
 

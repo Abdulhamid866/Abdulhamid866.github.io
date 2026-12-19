@@ -12,6 +12,7 @@
 - Host of the podcast Psychological Conversations
 - Stated goal: AI engineering at a frontier lab, or a funded master's at MIT, Harvard or Oxford
 - Studies: Python, NumPy, deep learning and MLOps. Currently working through the Hugging Face Agents Course and Géron's Hands-On Machine Learning
+- Outside work: a kickboxing fighter
 
 ## Pages
 

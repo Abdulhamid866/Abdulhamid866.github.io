@@ -1,11 +1,11 @@
 /* ------------------------------------------------------------------
    Fonts
-   Self-hosted Inter variable, latin subset, weights 100-900, in both
-   roman and italic. No request leaves for a font CDN, and
-   font-display:swap means the text paints at once in the fallback stack.
+   Self-hosted Inter variable, latin subset, weights 100-900, roman only.
+   No request leaves for a font CDN, and font-display:swap means the text
+   paints at once in the fallback stack. Italic text uses the system serif
+   (--serif) so no second font file is downloaded.
    ------------------------------------------------------------------ */
 @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-var.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/inter-var-italic.woff2) format('woff2')}
 
 /* ---- tokens ------------------------------------------------------ */
 :root{
@@ -231,7 +231,7 @@ a{color:var(--green)}
   margin-bottom:var(--s4);
   background:var(--green);
 }
-.hero-cta{grid-column:1;margin:0}
+.hero-cta{grid-column:1;margin:0;display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center}
 .hero-cta a{
   display:inline-flex;
   align-items:center;
@@ -247,6 +247,8 @@ a{color:var(--green)}
   transition:background-color .22s ease,border-color .22s ease;
 }
 .hero-cta a:hover{background:var(--green-deep);border-color:var(--green-deep)}
+.hero-cta a.hero-cv{background:transparent;border-color:var(--ink);color:var(--ink)}
+.hero-cta a.hero-cv:hover{background:var(--ink);border-color:var(--ink);color:#f7f6f1}
 .hero-cta a span{transition:transform .3s var(--ease)}
 .hero-cta a:hover span{transform:translateX(5px)}
 
@@ -280,6 +282,9 @@ a{color:var(--green)}
 .project p{font-size:var(--fs-body);color:var(--ink-2);max-width:56ch}
 .project .project-note{font-size:var(--fs-small);color:var(--ink-3);margin-top:var(--s4);max-width:56ch}
 .card-link{margin-top:var(--s5);font-size:var(--fs-small)}
+.project-shot{margin:var(--s6) 0 0}
+.project-shot img{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line)}
+.project-shot figcaption{margin-top:var(--s3);font-size:var(--fs-meta);color:var(--ink-3)}
 .card-link a{
   display:inline-flex;
   align-items:center;
@@ -515,6 +520,7 @@ a{color:var(--green)}
   .hero-quote{grid-row:auto;max-width:46ch}
   .project{grid-template-columns:1fr;gap:var(--s6)}
   .about-intro{grid-template-columns:1fr;gap:var(--s5)}
+  .portrait{max-width:420px}
   .contact{grid-template-columns:1fr}
   .contact-intro{grid-column:1}
   .form{grid-column:1;margin-top:var(--s5)}

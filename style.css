@@ -534,3 +534,52 @@ a{color:var(--green)}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .js [data-reveal]{opacity:1;transform:none}
 }
+
+
+/* ---- research: areas of active study ----------------------------- */
+.research-intro{
+  max-width:66ch;
+  margin:0 0 clamp(28px,4vw,44px);
+  color:var(--ink);
+  font-size:clamp(19px,2.1vw,24px);
+  line-height:1.5;
+  letter-spacing:-.015em;
+}
+.research-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(28px,5vw,64px);
+}
+.research-card{
+  min-width:0;
+  padding:clamp(20px,2.6vw,30px) 0;
+  border-top:1px solid var(--line-strong);
+}
+.research-card .eyebrow{margin:0 0 var(--s3)}
+.research-card h3{font-size:var(--fs-h3);margin:0 0 var(--s3)}
+.research-card p:last-child{
+  max-width:52ch;
+  color:var(--ink-2);
+  font-size:var(--fs-small);
+  line-height:1.7;
+}
+.research-note{
+  max-width:76ch;
+  margin-top:var(--s5);
+  padding-top:var(--s4);
+  border-top:1px solid var(--line);
+  color:var(--ink-3);
+  font-size:var(--fs-small);
+}
+.research-note strong{color:var(--ink-2);font-weight:600}
+
+@media (max-width:860px){
+  .research-grid{grid-template-columns:1fr 1fr;column-gap:var(--s6)}
+}
+@media (max-width:560px){
+  .header-inner{gap:var(--s3)}
+  .site-nav{min-width:0;max-width:calc(100vw - 100px);overflow-x:auto;scrollbar-width:none}
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav ul{width:max-content;gap:12px}
+  .research-grid{grid-template-columns:1fr}
+}

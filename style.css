@@ -253,7 +253,6 @@ a{color:var(--green)}
 .hero-cta a:hover span{transform:translateX(5px)}
 
 .lead{font-size:var(--fs-lead);line-height:1.6;color:var(--ink-2);max-width:66ch}
-.cv-line{margin:var(--s3) 0 0;font-size:var(--fs-small)}
 
 /* ---- sections ---------------------------------------------------- */
 .section{margin-top:var(--section);scroll-margin-top:88px}
@@ -387,11 +386,6 @@ a{color:var(--green)}
 .about-intro-text .lead + .lead{margin-top:var(--s3)}
 .portrait{margin:0}
 .portrait img{width:100%;height:auto;display:block;border-radius:var(--radius);background:var(--tile)}
-.about-banner{margin:var(--s6) 0 0;max-width:520px}
-.banner-link{display:block;border-radius:var(--radius);text-decoration:none;transition:box-shadow .18s ease}
-.banner-link:hover{box-shadow:0 0 0 1px var(--green)}
-.banner-link:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.about-banner img{width:100%;aspect-ratio:3.2/1;object-fit:cover;object-position:center;border-radius:var(--radius)}
 
 .links{
   list-style:none;

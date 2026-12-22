@@ -201,6 +201,15 @@ a{color:var(--green)}
 }
 .hero-name span{display:block}
 .hero-name span:last-child{color:var(--ink-3)}
+/* one understated credential line, directly under the name */
+.hero-credit{
+  margin:clamp(16px,1.7vw,22px) 0 0;
+  font-size:var(--fs-small);
+  font-weight:500;
+  line-height:1.5;
+  letter-spacing:.01em;
+  color:var(--ink-2);
+}
 .hero-copy{
   display:grid;
   grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);

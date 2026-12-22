@@ -389,26 +389,47 @@ a{color:var(--green)}
 .portrait{margin:0}
 .portrait img{width:100%;height:auto;display:block;border-radius:var(--radius);background:var(--tile)}
 
+/* social: official brand marks, one calm button treatment for the row */
 .links{
   list-style:none;
   display:flex;
   flex-wrap:wrap;
-  gap:var(--s3) clamp(20px,2.6vw,36px);
+  gap:var(--s3);
   padding:var(--s5) 0 0;
   margin:clamp(32px,4vw,48px) 0 0;
   border-top:1px solid var(--line-strong);
 }
+.links li{display:flex}
 .links a{
   display:inline-flex;
   align-items:center;
-  gap:var(--s2);
-  text-decoration:none;
-  color:var(--ink-2);
+  justify-content:center;
+  gap:var(--s3);
+  min-height:42px;
+  padding:0 var(--s4);
+  border:1px solid var(--line-strong);
+  border-radius:999px;
+  background:var(--card);
+  color:var(--ink);
   font-size:var(--fs-small);
-  transition:color .18s ease;
+  font-weight:500;
+  line-height:1;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:color .18s ease,border-color .18s ease,background-color .18s ease;
 }
-.links a:hover{color:var(--green)}
-.links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.links a:hover{
+  color:#fff;
+  border-color:var(--green);
+  background:var(--green);
+}
+.links a:focus-visible{border-radius:999px}
+.links svg{fill:currentColor;stroke:none;flex:none;display:block}
+@media (max-width:500px){
+  .links{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+  .links a{width:100%;padding:0 var(--s3)}
+  .links li:last-child{grid-column:1 / -1}
+}
 
 .podcast-banner{
   display:grid;

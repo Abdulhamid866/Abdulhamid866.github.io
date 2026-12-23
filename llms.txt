@@ -18,6 +18,7 @@
 
 - [Home](https://abdulhamid866.github.io/): profile, current build priorities, projects and contact
 - [AI ASSOCIATION](https://abdulhamid866.github.io/ai-association/): the organization he founded
+- [النسخة العربية](https://abdulhamid866.github.io/ar/): the same profile in Arabic, right to left, with the same claims
 
 ## AI Association
 

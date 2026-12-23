@@ -1,0 +1,107 @@
+/* ------------------------------------------------------------------
+   Arabic / RTL layer, loaded after style.css on /ar/ only.
+   It adds one self-hosted Arabic face and mirrors the few physical
+   properties in style.css. Nothing here changes the English page.
+   ------------------------------------------------------------------ */
+
+/* IBM Plex Sans Arabic, arabic subset, self-hosted like Inter.
+   It ships as static weights, so the four the page actually uses are declared
+   (400/500/600/700); the browser's own weight matching lands 550 on 600 and
+   650 on 700, which is what the type scale asks for anyway.
+   The unicode-range keeps Latin words (Papertrail, GitHub, OpenAI) on Inter,
+   so both languages read in the same voice. */
+@font-face{
+  font-family:'IBM Plex Sans Arabic';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url(fonts/plex-arabic-400.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+@font-face{
+  font-family:'IBM Plex Sans Arabic';
+  font-style:normal;
+  font-weight:500;
+  font-display:swap;
+  src:url(fonts/plex-arabic-500.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+@font-face{
+  font-family:'IBM Plex Sans Arabic';
+  font-style:normal;
+  font-weight:600;
+  font-display:swap;
+  src:url(fonts/plex-arabic-600.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+@font-face{
+  font-family:'IBM Plex Sans Arabic';
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url(fonts/plex-arabic-700.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
+
+:root{
+  --font:'IBM Plex Sans Arabic',Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+/* ---- Arabic type: no negative tracking (it breaks the joins), a
+   taller line box, and labels big enough to stay legible. ---------- */
+body{line-height:1.8}
+h1,h2,h3,p,li,a,label,figcaption,.hero-name,.hero-credit,.lead,.eyebrow,
+.statement .lead,.research-intro,.values li,.facts span,.field label,
+.podcast-kicker,.podcast-description,.podcast-action,.hero-cta a{letter-spacing:normal}
+.eyebrow{font-size:12px}
+.hero-name{font-size:clamp(42px,7.4vw,88px);line-height:1.14}
+.hero-credit{font-size:var(--fs-small)}
+.lead{line-height:1.8}
+.statement .lead{line-height:1.65;max-width:34ch}
+.values li{line-height:1.35}
+.project p,.research-card p:last-child{line-height:1.8}
+
+/* ---- mirroring -------------------------------------------------- */
+.progress span{transform-origin:right}
+.site-nav a::after{transform-origin:right}
+.num{margin-right:0;margin-left:.85em}
+.section-head .eyebrow{text-align:left;margin-left:0;margin-right:auto}
+.statement{
+  border-left:0;
+  border-right:2px solid var(--green);
+  padding-left:0;
+  padding-right:clamp(20px,3vw,40px);
+}
+.mark:hover span{transform:translateX(-2px)}
+.hero-cta a:hover span{transform:translateX(-5px)}
+.card-link a:hover span{transform:translateX(-4px)}
+.values li:hover{transform:translateX(-6px)}
+
+/* the language switch sits at the far end of the nav in both directions */
+.lang-switch{
+  padding-left:0;
+  margin-left:0;
+  padding-right:var(--s4);
+  margin-right:var(--s2);
+  border-left:0;
+  border-right:1px solid var(--line-strong);
+}
+
+/* the quote is his own English wording: it keeps reading left to right,
+   and the block sits on the Arabic reading edge */
+.hero-quote{text-align:right}
+.hero-quote::before{margin-left:auto}
+
+/* Latin titles inside the Arabic page sit on the Arabic reading edge */
+.podcast-title{text-align:right}
+
+/* Latin input in an RTL form: type left to right, align to the field edge */
+.field input[dir="ltr"]{text-align:right}
+
+@media (max-width:860px){
+  .statement{padding-left:0;padding-right:clamp(20px,3vw,40px)}
+}
+@media (max-width:560px){
+  .section-head .eyebrow{text-align:right;margin-right:0;margin-left:0}
+  .lang-switch{padding-right:var(--s3);margin-right:0}
+}

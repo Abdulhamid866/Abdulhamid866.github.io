@@ -632,3 +632,29 @@ a{color:var(--green)}
   .site-nav a{font-size:12px;padding:8px 0}
   .research-grid{grid-template-columns:1fr}
 }
+
+/* ---- language switch: one quiet item at the end of the nav ------- */
+.lang-switch{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding-left:var(--s4);
+  margin-left:var(--s2);
+  border-left:1px solid var(--line-strong);
+  font-size:var(--fs-meta);
+  line-height:1;
+  white-space:nowrap;
+}
+.lang-switch a,
+.lang-switch span{
+  font-size:var(--fs-meta);
+  color:var(--ink-2);
+  text-decoration:none;
+}
+.lang-switch .lang-current{color:var(--ink);font-weight:550}
+.lang-switch .lang-sep{color:var(--line-strong)}
+.lang-switch a:hover{color:var(--ink)}
+@media (max-width:560px){
+  .lang-switch{padding-left:var(--s3);margin-left:0;gap:5px}
+  .lang-switch a,.lang-switch span{font-size:12px}
+}

@@ -633,14 +633,12 @@ a{color:var(--green)}
   .research-grid{grid-template-columns:1fr}
 }
 
-/* ---- language switch: one quiet item at the end of the nav ------- */
+/* ---- language switch: one quiet item at the end of the footer ----- */
+.footer-end{display:flex;align-items:center;gap:var(--s4);flex-wrap:wrap}
 .lang-switch{
-  display:flex;
+  display:inline-flex;
   align-items:center;
   gap:6px;
-  padding-left:var(--s4);
-  margin-left:var(--s2);
-  border-left:1px solid var(--line-strong);
   font-size:var(--fs-meta);
   line-height:1;
   white-space:nowrap;
@@ -648,13 +646,16 @@ a{color:var(--green)}
 .lang-switch a,
 .lang-switch span{
   font-size:var(--fs-meta);
-  color:var(--ink-2);
+  color:var(--ink-3);
   text-decoration:none;
 }
-.lang-switch .lang-current{color:var(--ink);font-weight:550}
+.site-footer .lang-switch a{border-bottom:0}
+.site-footer .lang-switch a:hover{border-bottom-color:transparent}
+.lang-switch .lang-current{color:var(--ink-2);font-weight:500}
 .lang-switch .lang-sep{color:var(--line-strong)}
 .lang-switch a:hover{color:var(--ink)}
 @media (max-width:560px){
-  .lang-switch{padding-left:var(--s3);margin-left:0;gap:5px}
+  .footer-end{gap:var(--s3)}
+  .lang-switch{gap:5px}
   .lang-switch a,.lang-switch span{font-size:12px}
 }

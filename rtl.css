@@ -77,16 +77,6 @@ h1,h2,h3,p,li,a,label,figcaption,.hero-name,.hero-credit,.lead,.eyebrow,
 .card-link a:hover span{transform:translateX(-4px)}
 .values li:hover{transform:translateX(-6px)}
 
-/* the language switch sits at the far end of the nav in both directions */
-.lang-switch{
-  padding-left:0;
-  margin-left:0;
-  padding-right:var(--s4);
-  margin-right:var(--s2);
-  border-left:0;
-  border-right:1px solid var(--line-strong);
-}
-
 /* the quote is his own English wording: it keeps reading left to right,
    and the block sits on the Arabic reading edge */
 .hero-quote{text-align:right}
@@ -103,5 +93,4 @@ h1,h2,h3,p,li,a,label,figcaption,.hero-name,.hero-credit,.lead,.eyebrow,
 }
 @media (max-width:560px){
   .section-head .eyebrow{text-align:right;margin-right:0;margin-left:0}
-  .lang-switch{padding-right:var(--s3);margin-right:0}
 }

@@ -5,7 +5,7 @@
 <script>document.documentElement.className += " js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdulhamid Alsabagh | AI Engineer</title>
-<meta name="description" content="Abdulhamid Alsabagh, an AI Engineer in Tanta, Egypt: a PDF research assistant built on the OpenAI API with citations, plus what he is learning in machine learning and MLOps.">
+<meta name="description" content="Abdulhamid Alsabagh, an AI Engineer in Tanta, Egypt: a PDF research assistant built on the OpenAI API that answers with the passages it retrieved, plus what he is learning in machine learning and MLOps.">
 <meta name="theme-color" content="#f6f5f0">
 <link rel="canonical" href="https://abdulhamid866.github.io/">
 <link rel="alternate" hreflang="en" href="https://abdulhamid866.github.io/">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://abdulhamid866.github.io/">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Abdulhamid Alsabagh | AI Engineer">
-<meta property="og:description" content="AI Engineer in Tanta, Egypt. A PDF research assistant built on the OpenAI API with citations, and what he is learning in machine learning and MLOps.">
+<meta property="og:description" content="AI Engineer in Tanta, Egypt. A PDF research assistant built on the OpenAI API that answers with the passages it retrieved, and what he is learning in machine learning and MLOps.">
 <meta property="og:image" content="https://abdulhamid866.github.io/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -33,7 +33,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@abdulhmid06">
 <meta name="twitter:title" content="Abdulhamid Alsabagh | AI Engineer">
-<meta name="twitter:description" content="AI Engineer in Tanta, Egypt. A PDF research assistant built on the OpenAI API with citations, and what he is learning in machine learning and MLOps.">
+<meta name="twitter:description" content="AI Engineer in Tanta, Egypt. A PDF research assistant built on the OpenAI API that answers with the passages it retrieved, and what he is learning in machine learning and MLOps.">
 <meta name="twitter:image" content="https://abdulhamid866.github.io/og-image.png">
 <script type="application/ld+json">
 {
@@ -140,7 +140,7 @@
     <p class="hero-credit">Member of the a16z Speedrun Talent Network</p>
   </div>
   <div class="hero-copy">
-    <p class="lead">I build AI systems that read long documents and answer from them, so every answer can be traced to its source. The first is Papertrail, a PDF research assistant for readers who work closely with research papers.</p>
+    <p class="lead">I build AI systems that read long documents and answer from them, so each answer arrives with the passages it was drawn from. The first is Papertrail, a PDF research assistant for readers who work closely with research papers.</p>
     <p class="hero-quote">‘planes inspired from birds, AI inspired from human intelligence’</p>
     <p class="hero-cta"><a href="#projects">See the work<span aria-hidden="true">→</span></a> <a class="hero-cv" href="cv.pdf" download>Download CV (PDF)</a></p>
   </div>
@@ -155,13 +155,13 @@
     <div class="project-main">
       <p class="eyebrow">In progress · 2026</p>
       <h3>Papertrail — a PDF research assistant</h3>
-      <p>Upload one research paper, ask questions about it, and receive answers that cite the passage they came from rather than inventing one.</p>
-      <p class="project-note">Built to test retrieval in practice: how a long paper behaves once indexed, and whether an answer can be traced back to a specific line.</p>
+      <p>Upload one research paper, ask questions about it, and get answers that come with the passages they were drawn from instead of an invented citation.</p>
+      <p class="project-note">Built to test retrieval in practice: how a long paper behaves once indexed, and whether the passages behind an answer can be found again in the paper.</p>
       <p class="card-link"><a href="https://github.com/Abdulhamid866/papertrail-research-assistant-v1" target="_blank" rel="noopener noreferrer">Read the code on GitHub<span aria-hidden="true"> →</span></a></p>
     </div>
     <ul class="facts">
       <li><span>Server</span>Plain Node http module, no framework</li>
-      <li><span>Upload</span>Hand-written multipart parsing, PDF only, 30 MB cap</li>
+      <li><span>Upload</span>Hand-written multipart parsing, PDF only, about 30 MB</li>
       <li><span>Retrieval</span>OpenAI Files and a vector store, one paper per session, index expires after a day</li>
       <li><span>Caveat</span>Runs locally and needs an OPENAI_API_KEY; there is no hosted demo yet</li>
     </ul>
